@@ -5,7 +5,7 @@ A machine learning project that predicts whether a loan application will be **ap
 ![Python](https://img.shields.io/badge/Python-3.x-blue) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-orange) ![Type](https://img.shields.io/badge/Type-Classification-green) ![Accuracy](https://img.shields.io/badge/Best%20Accuracy-94.02%25-brightgreen)
 
 ## 🔗 Project Files
-- 📓 [Jupyter Notebook](notebooks/Loan_approval.ipynb)
+- 📓 [Jupyter Notebook](notebook/Loan_approval.ipynb)
 - 📊 [Dataset (CSV)](data/loan_approval_classification.csv)
 
 ## 🎯 Objective
