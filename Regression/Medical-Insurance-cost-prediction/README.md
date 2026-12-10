@@ -6,7 +6,7 @@ A machine learning project that predicts a person's **yearly medical insurance c
 
 ## 🔗 Project Files
 - 📓 [Jupyter Notebook](./notebook/Medical_Insurance.ipynb)
-- 📊 [Dataset (CSV)]()
+- 📊 [Dataset (CSV)](https://github.com/Krunali23/ML-Projects/blob/main/Regression/Medical-Insurance-cost-prediction/data/medical_insurance_cost_regression%20.csv)
 
 ## 🎯 Objective
 Predict `insurance_charges` using details such as age, BMI, smoking status, chronic conditions, exercise, alcohol use and region.
