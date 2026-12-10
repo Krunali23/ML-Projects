@@ -5,7 +5,7 @@ A machine learning project that predicts a person's **yearly medical insurance c
 ![Python](https://img.shields.io/badge/Python-3.x-blue) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-orange) ![Type](https://img.shields.io/badge/Type-Regression-green) ![R2](https://img.shields.io/badge/Best%20R%C2%B2-0.953-brightgreen)
 
 ## 🔗 Project Files
-- 📓 [Jupyter Notebook](./notebook/Medical_Insurance.ipynb)
+- 📓 [Jupyter Notebook]([./notebook/Medical_Insurance.ipynb](https://github.com/Krunali23/ML-Projects/blob/main/Regression/Medical-Insurance-cost-prediction/%20notebook/Medical_Insurance.ipynb))
 - 📊 [Dataset (CSV)](https://github.com/Krunali23/ML-Projects/blob/main/Regression/Medical-Insurance-cost-prediction/data/medical_insurance_cost_regression%20.csv)
 
 ## 🎯 Objective
